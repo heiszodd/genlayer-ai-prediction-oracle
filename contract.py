@@ -11,7 +11,7 @@ Features:
 """
 
 import json
-import os
+import time
 from typing import Any, Dict, List
 
 # Placeholder imports for GenLayer SDK (replace with actual SDK when available)
@@ -124,4 +124,4 @@ class PredictionMarketContract:
         pass
 
     def _current_timestamp(self) -> int:
-        return int(os.time())
+        return int(time.time())
